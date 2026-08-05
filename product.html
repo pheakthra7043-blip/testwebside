@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfume Store</title>
+<style>
+    *{
+     margin:0;
+     padding:0;
+     box-sizing:border-box;
+     font-family:Arial, sans-serif;
+    }
+
+body{
+    background:#d6b2d0;
+}
+
+header{
+    background:#111;
+    color:rgb(244, 202, 244);
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:35px;
+}
+
+nav{
+    background:#333;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:rgb(243, 240, 242);
+    width:250px;
+    border-radius:10px;
+    
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:10px;
+}
+
+.price{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    background:black;
+    color:rgb(207, 169, 209);
+    border:none;
+    padding:10px 20px;
+    margin:15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:rgb(156, 153, 135);
+    color:rgb(205, 162, 208);
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Luxury Perfume Store</h1>
+<p>Original Perfume Collection</p>
+</header>
+
+    <nav>
+        <a href="/product.html">products</a>
+        <a href="/contact.html">Contact</a>       
+    </nav>
+<div class="container">
+
+<div class="products">
+
+<div class="card">
+<img src="/chanel.jpg" alt="Chanel">
+<h2>Chanel</h2>
+<p class="price">$120</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="/9am.jpg" alt="9AM">
+<h2>9AM</h2>
+<p class="price">$45</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="/9pm.jpg" alt="9PM">
+<h2>9PM</h2>
+<p class="price">$40</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="/st.jpg" alt="Stronger With You">
+<h2>Stronger With You</h2>
+<p class="price">$95</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Luxury Perfume Store | Designed with HTML </p>
+</footer>
+
+</body>
+</html>
